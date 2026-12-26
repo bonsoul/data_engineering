@@ -1,0 +1,429 @@
+record_key,cohort,rdt_result,sex,age,county,sub_county,ward,interview_date
+household:44,household,Non-Reactive,Female,26.0,Baringo,Baringo North,Kabartonjo,2019-01-26
+household:45,household,Non-Reactive,Female,27.0,Baringo,Baringo North,Kabartonjo,2019-01-26
+household:46,household,Non-Reactive,Female,50.0,Baringo,Baringo North,Kabartonjo,2019-01-26
+household:47,household,Non-Reactive,Female,51.0,Baringo,Baringo North,Kabartonjo,2019-01-26
+household:48,household,Non-Reactive,Male,28.0,Baringo,Baringo North,Kabartonjo,2019-01-26
+household:49,household,Non-Reactive,Female,24.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:50,household,Non-Reactive,Female,29.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:51,household,Non-Reactive,Female,74.0,Baringo,Baringo North,Saimosoi,2019-01-27
+household:52,household,Non-Reactive,Female,30.0,Baringo,Baringo North,Saimosoi,2019-01-27
+household:53,household,Non-Reactive,Female,36.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:54,household,Non-Reactive,Female,20.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:55,household,Non-Reactive,Male,38.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:56,household,Non-Reactive,Male,28.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:57,household,Non-Reactive,Male,43.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:58,household,Non-Reactive,Female,80.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:59,household,Non-Reactive,Female,35.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:60,household,Declined,Female,35.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:61,household,Non-Reactive,Female,75.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:62,household,Non-Reactive,Female,23.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:63,household,Non-Reactive,Male,32.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:64,household,Non-Reactive,Female,42.0,Baringo,Baringo North,Saimo Kipsaraman,2019-01-27
+household:65,household,Non-Reactive,Male,29.0,Baringo,Baringo North,Saimo Kipsaraman,2019-01-27
+household:66,household,Non-Reactive,Female,32.0,Baringo,Baringo North,Saimo Kipsaraman,2019-01-27
+household:67,household,Non-Reactive,Female,38.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:68,household,Non-Reactive,Female,50.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:69,household,Declined,Female,35.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:70,household,Non-Reactive,Female,25.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:71,household,Non-Reactive,Female,28.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:72,household,Non-Reactive,Female,60.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:73,household,Non-Reactive,Male,21.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:74,household,Non-Reactive,Male,25.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:75,household,Non-Reactive,Male,35.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:76,household,Non-Reactive,Male,54.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:77,household,Non-Reactive,Male,57.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:78,household,Non-Reactive,Male,75.0,Baringo,Baringo North,Barwesa,
+household:79,household,Reactive,Male,66.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:80,household,Non-Reactive,Male,70.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:81,household,Non-Reactive,Female,74.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:82,household,Non-Reactive,Male,50.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:83,household,Non-Reactive,Male,65.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:84,household,Non-Reactive,Male,50.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:85,household,Non-Reactive,Female,59.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:86,household,Non-Reactive,Male,27.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:87,household,Reactive,Male,45.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:88,household,Non-Reactive,Male,38.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:89,household,Non-Reactive,Male,38.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:90,household,Reactive,Male,23.0,Baringo,Baringo North,Barwesa,2019-01-28
+household:91,household,Reactive,Male,20.0,Baringo,Baringo North,Bartabwa,2019-01-29
+household:92,household,Non-Reactive,Female,20.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:93,household,Non-Reactive,Male,33.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:94,household,Reactive,Female,35.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:95,household,Non-Reactive,Male,60.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:96,household,Non-Reactive,Male,62.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:97,household,Non-Reactive,Male,57.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:98,household,Non-Reactive,Female,74.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:99,household,Non-Reactive,Male,69.0,Baringo,Baringo North,Bartabwa,2019-01-30
+household:100,household,Non-Reactive,Female,65.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:101,household,Reactive,Female,76.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:102,household,Reactive,Female,79.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:103,household,Non-Reactive,Male,41.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:104,household,Non-Reactive,Female,32.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:105,household,Non-Reactive,Male,23.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:106,household,Non-Reactive,Male,39.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:107,household,Reactive,Male,22.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:108,household,Non-Reactive,Male,32.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:109,household,Non-Reactive,Male,24.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:110,household,Reactive,Male,23.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:111,household,Non-Reactive,Female,39.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:112,household,Non-Reactive,Male,21.0,Baringo,Baringo South,Lower Mochongoi,2019-01-30
+household:113,household,Non-Reactive,Female,32.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:114,household,Non-Reactive,Male,51.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:115,household,Non-Reactive,Female,30.0,Baringo,Baringo South,Mukutani,2019-01-30
+household:116,household,Non-Reactive,Female,56.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:117,household,Non-Reactive,Male,65.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:118,household,Non-Reactive,Male,52.0,Baringo,Mogotio,Mogotio,2019-01-31
+household:119,household,Non-Reactive,Female,47.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:120,household,Non-Reactive,Female,37.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:121,household,Non-Reactive,Female,18.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:122,household,Non-Reactive,Male,78.0,Baringo,Mogotio,Emining,2019-01-31
+household:123,household,Non-Reactive,Female,41.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:124,household,Non-Reactive,Male,67.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:125,household,Non-Reactive,Male,70.0,Baringo,Mogotio,Emining,2019-01-31
+household:126,household,Non-Reactive,Male,68.0,Baringo,Mogotio,Emining,2019-01-31
+household:127,household,Non-Reactive,Male,65.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:128,household,Non-Reactive,Male,66.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:129,household,Non-Reactive,Male,21.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:130,household,Non-Reactive,Male,45.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:131,household,Reactive,Female,41.0,Baringo,Mogotio,Emining,2019-01-31
+household:132,household,Reactive,Female,42.0,Baringo,Mogotio,Emining,2019-01-31
+household:133,household,Non-Reactive,Female,60.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:134,household,Non-Reactive,Male,60.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:135,household,Non-Reactive,Female,78.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:136,household,Reactive,Male,49.0,Baringo,Mogotio,Emining,2019-01-31
+household:137,household,Reactive,Male,,Baringo,Mogotio,Emining,2019-01-31
+household:138,household,Reactive,Female,55.0,Baringo,Mogotio,Emining,2019-01-31
+household:139,household,Non-Reactive,Female,24.0,Baringo,Mogotio,Emining,2019-01-31
+household:140,household,Non-Reactive,Male,38.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:141,household,Non-Reactive,Male,45.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:142,household,Reactive,Male,69.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:143,household,Non-Reactive,Male,39.0,Baringo,Mogotio,Kisanana,2019-02-01
+household:144,household,Reactive,Male,31.0,Baringo,Mogotio,Emining,2019-02-01
+household:145,household,Non-Reactive,Female,22.0,Baringo,Baringo North,Kabaritonjo,2019-01-26
+household:146,household,Non-Reactive,Female,30.0,Baringo,Baringo North,Kabaritonjo,2019-01-26
+household:147,household,Non-Reactive,Male,36.0,Baringo,Baringo North,Kabaritonjo,2019-01-26
+household:148,household,Non-Reactive,Female,53.0,Baringo,Baringo North,Kabaritonjo,2019-01-26
+household:149,household,Non-Reactive,Female,39.0,Baringo,Baringo North,Kabaritonjo,2019-01-26
+household:150,household,Non-Reactive,Male,39.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:151,household,Non-Reactive,Female,35.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:152,household,Non-Reactive,Female,45.0,Baringo,Baringo North,Karbatonjo,2019-01-27
+household:153,household,Non-Reactive,Female,67.0,Baringo,Baringo North,Saimosoi,2019-01-27
+household:154,household,Non-Reactive,Female,26.0,Baringo,Baringo North,Saimosoi,2019-01-27
+household:155,household,Non-Reactive,Female,29.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:156,household,Non-Reactive,Male,31.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:157,household,Non-Reactive,Female,32.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:158,household,Non-Reactive,Female,24.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:159,household,Non-Reactive,Female,29.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:160,household,Non-Reactive,Female,54.0,Baringo,Baringo North,Saimosoi,2019-01-27
+household:161,household,Non-Reactive,Female,45.0,Baringo,Baringo North,Saimo Kipsaraman,2019-01-27
+household:162,household,Non-Reactive,Female,30.0,Baringo,Baringo North,Kabartonjo,2019-01-27
+household:163,household,Non-Reactive,Male,69.0,Baringo,Baringo North,Saimo Kipsaraman,2019-01-27
+household:164,household,Non-Reactive,Female,46.0,Baringo,Baringo North,Saimo Kipsaraman,2019-01-27
+household:165,household,Non-Reactive,Male,76.0,Baringo,Baringo North,Saimo Kipsaraman,2019-01-27
+household:166,household,Reactive,Male,32.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:167,household,Non-Reactive,Female,28.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:168,household,Non-Reactive,Female,29.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:169,household,Non-Reactive,Female,25.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:170,household,Non-Reactive,Female,21.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:171,household,Non-Reactive,Female,45.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:172,household,Reactive,Male,67.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:173,household,Non-Reactive,Female,47.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:174,household,Reactive,Male,41.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:175,household,Non-Reactive,Male,30.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:176,household,Non-Reactive,Male,56.0,Baringo,Baringo North,Barwessaa,2019-01-28
+household:177,household,Non-Reactive,Male,75.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:178,household,Non-Reactive,Male,45.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:179,household,Non-Reactive,Female,50.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:180,household,Non-Reactive,Male,40.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:181,household,Non-Reactive,Female,42.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:182,household,Reactive,Male,50.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:183,household,Reactive,Male,46.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:184,household,Non-Reactive,Female,45.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:185,household,Non-Reactive,Female,40.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:186,household,Non-Reactive,Male,47.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:187,household,Non-Reactive,Male,47.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:188,household,Non-Reactive,Female,62.0,Baringo,Baringo North,Barwessa,2019-01-28
+household:189,household,Non-Reactive,Female,30.0,Baringo,Baringo South,Mukatanii,2019-01-30
+household:190,household,Non-Reactive,Female,25.0,Baringo,Baringo South,Mukutanii,2019-01-30
+household:191,household,Non-Reactive,Female,50.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:192,household,Non-Reactive,Female,36.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:193,household,Non-Reactive,Male,38.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:194,household,Non-Reactive,Male,50.0,Baringo,Baringo South,Mukutanii,2019-01-30
+household:195,household,Non-Reactive,Female,55.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:196,household,Non-Reactive,Female,68.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:197,household,Non-Reactive,Female,70.0,Baringo,Baringo South,Makutanii,2019-01-30
+household:198,household,Non-Reactive,Male,75.0,Baringo,Baringo South,Makutanii,2019-01-30
+household:199,household,Non-Reactive,Male,48.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:200,household,Non-Reactive,Female,50.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:201,household,Non-Reactive,Female,40.0,Baringo,Baringo South,Mchongoi,2019-01-30
+household:202,household,Non-Reactive,Female,51.0,Baringo,Baringo South,Mchongoi,2019-01-30
+household:203,household,Non-Reactive,Female,35.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:204,household,Non-Reactive,Female,70.0,Baringo,Baringo South,Mchongoi,2019-01-30
+household:205,household,Non-Reactive,Female,32.0,Baringo,Baringo South,Mchongoi,2019-01-30
+household:206,household,Non-Reactive,Male,24.0,Baringo,Baringo South,Ilichamus,2019-01-30
+household:207,household,Non-Reactive,Female,35.0,Baringo,Baringo South,Mchongoi,2019-01-30
+household:208,household,Non-Reactive,Female,47.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:209,household,Non-Reactive,Female,36.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:210,household,Non-Reactive,Male,32.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:211,household,Non-Reactive,Male,33.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:212,household,Non-Reactive,Female,28.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:213,household,Non-Reactive,Female,63.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:214,household,Reactive,Male,52.0,Baringo,Mogotio,Emining,2019-01-31
+household:215,household,Reactive,Male,41.0,Baringo,Mogotio,Emining,2019-01-31
+household:216,household,Reactive,Male,54.0,Baringo,Mogotio,Emining,2019-01-31
+household:217,household,Non-Reactive,Female,58.0,Baringo,Mogotio,Emining,2019-02-02
+household:218,household,Non-Reactive,Female,30.0,Baringo,Mogotio,Emining,2019-01-31
+household:219,household,Reactive,Male,26.0,Baringo,Mogotio,Emining,2019-01-31
+household:220,household,Non-Reactive,Male,20.0,Baringo,Mogotio,Emining,2019-01-31
+household:221,household,Non-Reactive,Male,68.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:222,household,Reactive,Male,32.0,Baringo,Mogotio,Emining,2019-01-31
+household:223,household,Non-Reactive,Female,42.0,Baringo,Mogotio,Emining,2019-01-31
+household:224,household,Non-Reactive,Male,23.0,Baringo,Mogotio,Emining,2019-01-31
+household:225,household,Non-Reactive,Male,59.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:226,household,Non-Reactive,Male,24.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:227,household,Non-Reactive,Male,40.0,Baringo,Mogotio,Kisanana,2019-01-31
+household:228,household,Reactive,Male,30.0,Baringo,Mogotio,Emining,2019-01-31
+household:229,household,Reactive,Male,60.0,Baringo,Mogotio,Emining,2019-01-31
+household:230,household,Non-Reactive,Male,51.0,Baringo,Mogotio,Emining,2019-01-31
+household:231,household,Reactive,Male,30.0,Baringo,Mogotio,Emining,2019-01-31
+household:232,household,Non-Reactive,Female,40.0,Baringo,Mogotio,Emining,2019-01-31
+household:233,household,Non-Reactive,Female,46.0,Baringo,Mogotio,Emining,2019-01-31
+household:234,household,Non-Reactive,Female,19.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:235,household,Non-Reactive,Male,36.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:236,household,Non-Reactive,Male,38.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:237,household,Non-Reactive,Male,40.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:238,household,Non-Reactive,Male,24.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:239,household,Non-Reactive,Male,47.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:240,household,Reactive,Male,18.0,Baringo,Mogotio,Kisanana,2019-02-01
+household:241,household,Non-Reactive,Male,27.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:242,household,Non-Reactive,Female,33.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:243,household,Non-Reactive,Female,35.0,Baringo,Mogotio,Kisanana,2019-02-01
+household:244,household,Non-Reactive,Female,35.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:245,household,Non-Reactive,Male,52.0,Baringo,Mogotio,Kisanana,2019-02-01
+household:246,household,Non-Reactive,Male,58.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:247,household,Non-Reactive,Male,65.0,Baringo,Mogotio,Kisanana,2019-02-01
+household:248,household,Non-Reactive,Female,63.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:249,household,Non-Reactive,Male,29.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:250,household,Reactive,Male,29.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:251,household,Non-Reactive,Male,36.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:252,household,Reactive,Female,27.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:253,household,Non-Reactive,Male,62.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:254,household,Non-Reactive,Male,38.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:255,household,Reactive,Female,60.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:256,household,Non-Reactive,Female,78.0,Baringo,Mogotio,Kisanana,2019-02-01
+household:257,household,Non-Reactive,Male,80.0,Baringo,Mogotio,Mogoti,2019-02-01
+household:258,household,Non-Reactive,Female,41.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:259,household,Non-Reactive,Female,42.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:260,household,Non-Reactive,Female,27.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:261,household,Reactive,Female,21.0,Baringo,Baringo South,Margat,2019-02-01
+household:262,household,Non-Reactive,Female,26.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:263,household,Non-Reactive,,50.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:264,household,Non-Reactive,Female,33.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:265,household,Non-Reactive,Female,27.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:266,household,Declined,Female,35.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:267,household,Non-Reactive,Female,52.0,Baringo,Baringo South,Margat,2019-02-01
+household:268,household,Non-Reactive,Male,34.0,Baringo,Baringo South,Marigat,2019-02-01
+household:269,household,Non-Reactive,Female,63.0,Baringo,Baringo South,Marigat,2019-02-01
+household:270,household,Non-Reactive,Female,27.0,Baringo,Baringo North,Bartabwa,2019-02-01
+household:271,household,Non-Reactive,Male,52.0,Baringo,Baringo South,Marigat,2019-02-01
+household:272,household,Non-Reactive,Female,68.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+household:273,household,Non-Reactive,Female,33.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+household:274,household,Non-Reactive,Female,20.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+household:275,household,Non-Reactive,Male,74.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-02
+household:276,household,Non-Reactive,Male,41.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-02
+household:277,household,Non-Reactive,Male,58.0,Baringo,Baringo North,Saimo Kipsarama,2019-02-02
+household:278,household,Non-Reactive,Female,46.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-02
+household:279,household,Non-Reactive,Male,20.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-02
+household:280,household,Declined,Female,37.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:281,household,Non-Reactive,Male,15.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:282,household,Non-Reactive,Female,32.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:283,household,Non-Reactive,Male,49.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:284,household,Non-Reactive,Female,34.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:285,household,Non-Reactive,Female,48.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:286,household,Non-Reactive,Male,78.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:287,household,Non-Reactive,Female,33.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:288,household,Non-Reactive,Male,45.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:289,household,Non-Reactive,Female,72.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:290,household,Non-Reactive,Female,41.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:291,household,Non-Reactive,Female,26.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:292,household,Non-Reactive,Female,53.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:293,household,Non-Reactive,Female,31.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:294,household,Non-Reactive,Female,47.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:295,household,Non-Reactive,,42.0,Baringo,Mogotio,Mogotio,2019-02-01
+household:296,household,Non-Reactive,Female,39.0,Baringo,Baringo South,Marigat,2019-02-01
+household:297,household,Reactive,Female,25.0,Baringo,Baringo South,Marigat,2019-02-01
+household:298,household,Non-Reactive,Female,55.0,Baringo,Baringo South,Marigat,2019-02-01
+household:299,household,Non-Reactive,Female,45.0,Baringo,Baringo South,Marigat,2019-02-01
+household:300,household,Non-Reactive,Male,52.0,Baringo,Baringo South,Marigat,2019-02-01
+household:301,household,Non-Reactive,Female,28.0,Baringo,Baringo South,Marigat,2019-02-01
+household:302,household,Non-Reactive,Male,27.0,Baringo,Baringo South,Marigat,2019-02-01
+household:303,household,Non-Reactive,Male,40.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-01
+household:304,household,Non-Reactive,Male,54.0,Baringo,Baringo South,Marigat,2019-02-01
+household:305,household,Non-Reactive,Male,60.0,Baringo,Baringo South,Marigat,2019-02-01
+household:306,household,Non-Reactive,,35.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-01
+household:307,household,Non-Reactive,Female,35.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-01
+household:308,household,Non-Reactive,Female,40.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+household:309,household,Non-Reactive,Female,27.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+household:310,household,Non-Reactive,Female,22.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+household:311,household,Non-Reactive,Female,24.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+household:312,household,Non-Reactive,Male,75.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-02
+household:313,household,Non-Reactive,Male,53.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+household:314,household,Non-Reactive,Male,32.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-02
+household:315,household,Non-Reactive,Male,40.0,Baringo,Baringo North,Saimo Kipsaraman,2019-02-02
+prison:1,prison,Non-Reactive,,44.0,Baringo,Baringo North,Saimo Kipsaraman,2019-01-29
+prison:2,prison,Non-Reactive,,50.0,Baringo,Eldama Ravine,Emgwen,2019-01-29
+prison:3,prison,Non-Reactive,,45.0,Baringo,Tiaty,Churo Amaya,2019-01-29
+prison:4,prison,Non-Reactive,,47.0,Vihiga,Amisi,Tambua,2019-01-29
+prison:5,prison,Non-Reactive,,30.0,Bungoma,Sirisia,South Risir,2019-01-29
+prison:6,prison,Non-Reactive,,28.0,Baringo,Tiaty,Churo,2019-01-29
+prison:7,prison,Non-Reactive,,52.0,Kakamega,Shinyalu,Ilesi,2019-01-29
+prison:8,prison,Reactive,,39.0,Samburu,Samburu North,Ndoto,2019-01-29
+prison:9,prison,Non-Reactive,,39.0,Baringo,Baringo North,Barwesa,2019-01-29
+prison:10,prison,Non-Reactive,,58.0,West Pokot,Kapenguria,Riwo,2019-01-29
+prison:11,prison,Non-Reactive,,24.0,Baringo,Baringo North,Kabartonjo,2019-01-29
+prison:12,prison,Non-Reactive,,23.0,Baringo,Baringo North,Barwesa,2019-01-29
+prison:13,prison,Reactive,,42.0,Baringo,Baringo Central,Salawa,2019-01-29
+prison:14,prison,Reactive,,41.0,Baringo,Baringo North,Barwesa,2019-01-29
+prison:15,prison,Non-Reactive,,28.0,Baringo,Baringo Cent Ral,Chebano,2019-01-29
+prison:16,prison,Non-Reactive,,27.0,Baringo,Baringo Central,Kabarnet,2019-01-29
+prison:17,prison,Non-Reactive,,38.0,Baringo,Baringo North,Barwesa,2019-01-29
+prison:18,prison,Non-Reactive,,30.0,Baringo,Marigat,Eldume,2019-01-29
+prison:19,prison,Non-Reactive,,40.0,Baringo,Baringo Central,Kapropita,2019-01-29
+prison:20,prison,Declined,,31.0,Baringo,Kasitoi,Dont Know,2019-01-29
+prison:21,prison,Reactive,,40.0,Elgeiyo Marakwet,Keiyo South,Soi,2019-01-29
+prison:22,prison,Non-Reactive,,38.0,Nakuru,Rongai,Kambi Ya Moto,2019-01-29
+prison:23,prison,Non-Reactive,,20.0,Turkana,Turkana East,Kapedo,2019-01-29
+prison:24,prison,Non-Reactive,,40.0,Baringo,Baringo North,Bartabwa,2019-01-29
+prison:25,prison,Non-Reactive,,18.0,Baringo,Marigat,,2019-01-29
+prison:26,prison,Non-Reactive,,,Baringo,Baringo North,,2019-01-29
+prison:27,prison,Non-Reactive,,19.0,Baringo,Marigat,Saimo Soi,2019-01-29
+prison:28,prison,Non-Reactive,,25.0,Baringo,Baringo Central,Kabarnet,2019-01-29
+prison:29,prison,Non-Reactive,,28.0,Baringo,Baringo Central,Kabarnet Ward,2019-01-29
+prison:30,prison,Declined,,23.0,Baringo,Baringo North,Barwesa,2019-01-29
+prison:31,prison,Non-Reactive,,24.0,Baringo,Marigat,Yatui,2019-01-29
+prison:32,prison,Non-Reactive,,46.0,Baringo,Baringo North,Barwesa,2019-01-29
+prison:33,prison,Non-Reactive,,24.0,Baringo,Baringo North,Kabartonjo,2019-01-29
+prison:34,prison,Declined,,30.0,Baringo,,,2019-01-29
+prison:35,prison,Non-Reactive,,55.0,Siaya,South Alego,Bardi,2019-02-02
+prison:36,prison,Non-Reactive,,44.0,Baringo,Mogotio,Emining,2019-02-02
+prison:37,prison,Non-Reactive,,55.0,Baringo,Baringo Central,Kabarnet,2019-02-02
+prison:38,prison,Non-Reactive,,39.0,Samburu,Maralal,,
+prison:39,prison,Non-Reactive,,25.0,Baringo,Baringo Central,Kabartonjo,2019-02-02
+prison:40,prison,Non-Reactive,,27.0,Baringo,Baringo East,Silali,2019-02-02
+prison:41,prison,Non-Reactive,,47.0,Baringo,Baingo Central,Kewamoi,2019-01-29
+prison:42,prison,Non-Reactive,,39.0,Elgeyo Marakwet,Keiyo North,Tambach,2019-01-29
+prison:43,prison,Non-Reactive,,45.0,Uasingishu,Eldoret East,Tembelio,2019-01-29
+prison:44,prison,Non-Reactive,,46.0,Baringo,Baringo Central,Sacho,2019-01-29
+prison:45,prison,Non-Reactive,,40.0,Elgeyo Marakwet,Keiyo North,Tambach,2019-01-29
+prison:46,prison,Non-Reactive,,40.0,Baringo,Baringo Central,Salawa,2019-01-29
+prison:47,prison,Non-Reactive,,44.0,Baringo North,Baringo North,Saimokipsaraman,2019-01-29
+prison:48,prison,Non-Reactive,,52.0,Baringo,Baringo North,Kabartonjo,2019-01-29
+prison:49,prison,Non-Reactive,,38.0,Baringo,Baringo North,Kabartonjo,2019-01-29
+prison:50,prison,Non-Reactive,,27.0,Baringo,Baringo North,Barwessa,2019-01-29
+prison:51,prison,Reactive,,40.0,Tranzoia,Saboti,Kitwamba,2019-01-19
+prison:52,prison,Non-Reactive,,22.0,Baringo,Baringo North,Kabartonjo,2019-01-29
+prison:53,prison,Non-Reactive,,32.0,Baringo,Baringo Central,Kabarnet,2019-01-01
+prison:54,prison,Non-Reactive,,33.0,Bungoma,Webuye,Chetambi,2019-01-29
+prison:55,prison,Non-Reactive,,29.0,Baringo,Baringo South,Ripko,2019-01-29
+prison:56,prison,Non-Reactive,,28.0,Baringo,Mogotio,Mogotio,2019-01-29
+prison:57,prison,Non-Reactive,,30.0,Baringo,Baringo North,Katiorin,2019-01-29
+prison:58,prison,Non-Reactive,,29.0,Baringo,Margat,Sogutei,2019-01-29
+prison:59,prison,Non-Reactive,,28.0,Laikipia,Marsabit,Laisamis,2019-01-29
+prison:60,prison,Declined,,27.0,Baringo,Marigat,Kapedo,2019-01-29
+prison:61,prison,Declined,,38.0,Baringo,Kabartonjo,Saimo,2019-01-29
+prison:62,prison,Non-Reactive,,28.0,Baringo,Margat,Saimosoi,2019-01-29
+prison:63,prison,Non-Reactive,,42.0,Baringo,,,2019-01-29
+prison:64,prison,Non-Reactive,,40.0,Baringo,Itura,,2019-01-29
+prison:65,prison,Non-Reactive,,41.0,Baringo,,,2019-01-29
+prison:66,prison,Non-Reactive,,24.0,Baringo,,,2019-01-29
+prison:67,prison,Non-Reactive,,56.0,Baringo,,,2019-01-29
+prison:68,prison,Non-Reactive,,44.0,Narok,Kilgoris,Osinoni,2019-01-29
+prison:69,prison,Non-Reactive,,32.0,Baringo,Margat,Msalabani,2019-01-29
+prison:70,prison,Non-Reactive,,34.0,Baringo,Baringo North,Kabartonjo,2019-01-29
+prison:71,prison,Declined,,22.0,Baringo,Baringo North,Barwessa,2019-01-29
+prison:72,prison,Declined,,29.0,Baringo,Marigat,,2019-01-29
+prison:73,prison,Declined,,31.0,Baringo,Baringo North,,2019-01-29
+prison:74,prison,Declined,,29.0,Baringo,,,2019-01-29
+prison:75,prison,Non-Reactive,,38.0,Marigat,,,2019-02-02
+prison:76,prison,Non-Reactive,,20.0,Baringo,Baringo Centra,Sakasa,2019-02-02
+prison:77,prison,Reactive,,34.0,Baringo,Baringo North,,2019-02-02
+prison:78,prison,Non-Reactive,,29.0,Baringo,Baringo Central,,2019-02-02
+prison:79,prison,Non-Reactive,,30.0,Baringo,Baringo North,Kabaritonjo,2019-02-09
+hcw:37,hcw,Non-Reactive,Female,30.0,,Baringo North,,2019-02-02
+hcw:38,hcw,Non-Reactive,Female,32.0,,Baringo North,,2019-02-02
+hcw:39,hcw,Non-Reactive,Female,43.0,,Baringo North,,2019-02-02
+hcw:40,hcw,Declined,Male,33.0,Baringo,Baringo Central,Marigat,2019-02-02
+hcw:41,hcw,Non-Reactive,Male,44.0,,Baringo Central,,2019-02-02
+hcw:42,hcw,Non-Reactive,Male,38.0,Baringo,Baringo Central,Mukutani,2019-02-02
+hcw:43,hcw,Non-Reactive,Male,30.0,Baringo,Baringo Central,Barwesa,2019-02-02
+hcw:44,hcw,Non-Reactive,Female,59.0,Baringo,Baringo North,Out Patient In The Health Centre,2019-01-28
+hcw:45,hcw,Non-Reactive,Female,41.0,,Baringo North,,2019-01-28
+hcw:46,hcw,Non-Reactive,Male,38.0,Baringo,Baringo North,Opd,2019-01-28
+hcw:47,hcw,Non-Reactive,Female,27.0,,Baringo South,,2019-01-30
+hcw:48,hcw,Non-Reactive,Female,32.0,,Baringo South,,2019-01-30
+hcw:49,hcw,Non-Reactive,Female,41.0,,Baringo South,,2019-02-02
+hcw:50,hcw,Non-Reactive,Male,48.0,Baringo,Baringo South,Kapkuikui,2019-01-30
+hcw:51,hcw,Non-Reactive,Male,60.0,Baringo,Baringo South,Marigat,2019-01-30
+hcw:52,hcw,Declined,Male,24.0,,Baringo South,,2019-01-30
+hcw:53,hcw,Non-Reactive,Female,29.0,Baringo,Mogotio,Mogotio,2019-02-01
+hcw:54,hcw,Reactive,Female,40.0,,Mogotio,,2019-02-01
+hcw:55,hcw,Non-Reactive,Female,42.0,,Mogotio,,2019-02-01
+hcw:56,hcw,Non-Reactive,Female,38.0,,Mogotio,,2019-02-01
+hcw:57,hcw,Non-Reactive,Male,29.0,Baringo,Mogotio,Mogotio,2019-02-01
+hcw:58,hcw,Non-Reactive,Male,31.0,Baringo,Mogotio,Mogotio,2019-02-01
+hcw:59,hcw,Non-Reactive,Female,25.0,,Mogotio,,2019-02-01
+hcw:60,hcw,Non-Reactive,Male,50.0,Baringo,Mogotio,Mogotio,2019-03-02
+hcw:61,hcw,Non-Reactive,Female,45.0,,Mogotio,,2019-02-01
+hcw:62,hcw,Non-Reactive,Female,57.0,,Mogotio,,2019-02-01
+hcw:63,hcw,Non-Reactive,Female,24.0,,Baringo South,,2019-02-01
+hcw:64,hcw,Non-Reactive,Female,51.0,,Baringo South,,2019-02-01
+hcw:65,hcw,Declined,Male,30.0,Baringo,Baringo South,Marigat,2019-02-01
+hcw:66,hcw,Non-Reactive,Male,39.0,Baringo,Baringo South,Marigat,2019-02-01
+hcw:67,hcw,Reactive,Male,40.0,,Baringo North,,2019-02-02
+hcw:68,hcw,Non-Reactive,Female,49.0,,Baringo North,,2019-02-02
+hcw:69,hcw,Non-Reactive,Male,31.0,Baringo,Baringo North,,2019-02-02
+hcw:70,hcw,Non-Reactive,Male,42.0,,Baringo North,,2019-02-02
+hcw:71,hcw,Declined,Male,31.0,,Baringo North,,2019-02-02
+hcw:72,hcw,Declined,Male,49.0,Baringo,Baringo North,Kabartonjo,2019-02-02
+hcw:1,hcw,Non-Reactive,Male,43.0,,Baringo North,,2019-01-28
+hcw:2,hcw,Non-Reactive,Female,42.0,Baringo,Baringo North,Barwesa,2019-01-28
+hcw:3,hcw,Non-Reactive,Male,42.0,Baringo,Baringo North,Barwesa,2019-01-28
+hcw:4,hcw,Non-Reactive,Female,42.0,Baringo,Baringo North,Barwesa,2019-01-28
+hcw:5,hcw,Non-Reactive,Male,25.0,,Baringo South,,2019-01-30
+hcw:6,hcw,Non-Reactive,Male,32.0,Baringo,Baringo South,Mukutani,2019-01-30
+hcw:7,hcw,Non-Reactive,,26.0,,Baringo South,,2019-01-30
+hcw:8,hcw,Non-Reactive,Male,24.0,Baringo,Baringo South,Mochongoi,2019-01-30
+hcw:9,hcw,Non-Reactive,Female,30.0,Baringo,Baringo South,Marigat,2019-01-30
+hcw:10,hcw,Non-Reactive,Male,30.0,Baringo,Baringo South,Marigat,2019-01-30
+hcw:11,hcw,Declined,Male,37.0,Baringo,Baringo South,Marigat,2019-01-30
+hcw:12,hcw,Non-Reactive,Male,28.0,Baringo,Baringo South,Marigat,2019-01-30
+hcw:13,hcw,Non-Reactive,Female,35.0,Baringo,Baringo South,Marigat,2019-01-30
+hcw:14,hcw,Non-Reactive,Male,26.0,Baringo,Baringo South,Marigat,2019-01-30
+hcw:15,hcw,Declined,,28.0,Baringo,Baringo South,Kabarnet...Female Ward,
+hcw:16,hcw,Reactive,Male,43.0,,Mogotio,,2019-02-01
+hcw:17,hcw,Non-Reactive,Female,40.0,Baringo,Mogotio,Mogotio,2019-02-01
+hcw:18,hcw,Non-Reactive,Female,30.0,Baringo,Mogotio,Mogotio,2019-02-01
+hcw:19,hcw,Non-Reactive,,44.0,,Mogotio,,2019-02-01
+hcw:20,hcw,Non-Reactive,Female,42.0,,Mogotio,,2019-02-01
+hcw:21,hcw,Non-Reactive,Female,36.0,,Mogotio,,2019-02-01
+hcw:22,hcw,Non-Reactive,Female,28.0,Baringo,Mogotio,Mogotio,2019-02-01
+hcw:23,hcw,Non-Reactive,Female,36.0,,Mogotio,,2019-02-01
+hcw:24,hcw,Non-Reactive,Female,,,Mogotio,,2019-02-01
+hcw:25,hcw,Non-Reactive,Female,32.0,Baringo,Mogotio,Mochongoi,2019-02-01
+hcw:26,hcw,Non-Reactive,Male,46.0,,Mogotio,,2019-02-01
+hcw:27,hcw,Non-Reactive,Male,30.0,Baringo,Baringo South,Saimo Soi,2019-02-01
+hcw:28,hcw,Declined,Female,34.0,Baringo,Baringo South,,2019-02-01
+hcw:29,hcw,Declined,Female,25.0,Baringo,Baringo South,Mochongoi,2019-02-01
+hcw:30,hcw,Non-Reactive,Male,51.0,Baringo,Baringo South,Marigat,2019-02-01
+hcw:31,hcw,Non-Reactive,Male,40.0,Baringo,Baringo South,Marigat,2019-02-01
+hcw:32,hcw,Non-Reactive,Male,30.0,Baringo,Baringo South,Marigat,2019-02-01
+hcw:33,hcw,Non-Reactive,Female,21.0,,Baringo South,,2019-02-01
+hcw:34,hcw,Reactive,Female,,Baringo,Baringo South,Marigat,2019-02-01
+hcw:35,hcw,Reactive,Male,40.0,,Baringo North,,2019-02-02
+hcw:36,hcw,Non-Reactive,Female,38.0,,Baringo North,,2019-02-02
+hcw:73,hcw,Non-Reactive,Female,37.0,,Baringo North,,2019-02-02
+hcw:74,hcw,Non-Reactive,Male,36.0,,Baringo North,,2019-02-02
+hcw:75,hcw,Declined,Female,28.0,,Baringo North,,2019-02-02
+hcw:76,hcw,Declined,Male,34.0,Baringo,Baringo North,,2019-02-02
+hcw:77,hcw,Declined,Male,25.0,Baringo,Baringo North,Kapropita,2019-02-02
