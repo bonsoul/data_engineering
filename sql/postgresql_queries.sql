@@ -1,6 +1,6 @@
 -- ============================================================
 -- OpenWeatherMap PostgreSQL — useful queries
--- Connect: psql -d weather_db -f queries_pg.sql
+-- Connect: psql -d weather_db -f sql/postgresql_queries.sql
 -- ============================================================
 
 

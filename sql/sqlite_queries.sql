@@ -1,6 +1,6 @@
 -- ============================================================
 -- OpenWeatherMap SQLite — useful queries
--- Run with: sqlite3 weather.db < queries.sql
+-- Run with: sqlite3 databases/weather.db < sql/sqlite_queries.sql
 --       or open weather.db in DB Browser for SQLite
 -- ============================================================
 

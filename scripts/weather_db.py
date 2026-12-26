@@ -18,11 +18,16 @@ import sqlite3
 import csv
 import argparse
 from datetime import datetime
+import os
+from pathlib import Path
+from dotenv import load_dotenv
+
+load_dotenv()
 
 # ── Config ────────────────────────────────────────────────────
-API_KEY  = "9e179a20d5b048eb0b205894d889e6b7"          # replace with your key
+API_KEY = os.getenv("OPENWEATHER_API_KEY")
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
-DB_FILE  = "weather.db"
+DB_FILE = str(Path(__file__).resolve().parent.parent / "databases" / "weather.db")
 
 CITIES = [
     "Nairobi", "Mombasa", "Kisumu",
@@ -150,6 +155,10 @@ def export_csv(conn, filename="weather_export.csv"):
 
 # ── Main ───────────────────────────────────────────────────────
 def main(query=False, export=False):
+    if not API_KEY:
+        print("OPENWEATHER_API_KEY is not set. Copy .env.example to .env and add your key.")
+        return
+
     conn = sqlite3.connect(DB_FILE)
     init_db(conn)
 

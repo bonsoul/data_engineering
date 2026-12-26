@@ -29,7 +29,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # ── Config ─────────────────────────────────────────────────────
-API_KEY  = os.getenv("OPENWEATHER_API_KEY", "YOUR_API_KEY_HERE")
+API_KEY = os.getenv("OPENWEATHER_API_KEY")
 BASE_URL = "https://api.openweathermap.org/data/2.5/weather"
 
 CITIES = [
@@ -46,7 +46,7 @@ def get_conn():
         port     = int(os.getenv("DB_PORT", "5432")),
         dbname   = os.getenv("DB_NAME",     "weather_db"),
         user     = os.getenv("DB_USER",     "postgres"),
-        password = os.getenv("DB_PASSWORD", "5432"),
+        password = os.getenv("DB_PASSWORD", ""),
     )
 
 
@@ -191,8 +191,12 @@ def export_csv(conn, filename="weather_export.csv"):
 
 
 # ── Migrate from SQLite ─────────────────────────────────────────
-def migrate_from_sqlite(conn, sqlite_path="weather.db"):
+def migrate_from_sqlite(conn, sqlite_path=None):
     """Copy all rows from the old SQLite database into PostgreSQL."""
+    if sqlite_path is None:
+        sqlite_path = str(
+            os.path.join(os.path.dirname(os.path.dirname(__file__)), "databases", "weather.db")
+        )
     if not os.path.exists(sqlite_path):
         print(f"SQLite file not found: {sqlite_path}")
         return
@@ -230,6 +234,10 @@ def migrate_from_sqlite(conn, sqlite_path="weather.db"):
 
 # ── Main ────────────────────────────────────────────────────────
 def main(query=False, export=False, migrate=False):
+    if not API_KEY and not migrate:
+        print("OPENWEATHER_API_KEY is not set. Copy .env.example to .env and add your key.")
+        return
+
     try:
         conn = get_conn()
         print("Connected to PostgreSQL ✓")
