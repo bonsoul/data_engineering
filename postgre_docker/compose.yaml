@@ -27,6 +27,19 @@ services:
       db:
         condition: service_healthy
 
+
+  loader:
+    build: .
+    profiles: ["load"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://myuser:mypassword@db:5432/mydb
+    volumes:
+      - ./trips.parquet:/app/trips.parquet:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+        
 volumes:
   pgdata:
   pgadmin_data:
