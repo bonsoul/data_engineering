@@ -39,6 +39,21 @@ services:
       db:
         condition: service_healthy
 
+  airflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+    command: standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "True"
+    ports:
+      - "127.0.0.1:8081:8080"
+    volumes:
+      - ./dags:/opt/airflow/dags
+    depends_on:
+      db:
+        condition: service_healthy
         
 volumes:
   pgdata:
